@@ -13,9 +13,7 @@ Use **Files → Import file** to open a newer v5 index.html or a draft backup. W
 1. Put index.html and editor.html side by side in the root of the repository on the main branch. Upload the extracted files. Keep draft backups out of the repository.
 2. In the repository, open **Settings → Pages**. Under Build and deployment, choose **Deploy from a branch**, select **main** and **/ (root)**, and save. If Pages is already configured, use its existing publishing folder and branch.
 3. After deployment, open the Pages address shown in Settings. For a project site, the address is normally `https://USERNAME.github.io/REPOSITORY/`. Bookmark `https://USERNAME.github.io/REPOSITORY/editor.html` for editing. Keep the project name in both URLs. For an account site, omit the repository segment.
-4. Give Joash repository write access if he will publish his own updates. Anyone able to visit the editor URL can make a local draft. GitHub controls who can commit a change.
 
-The public site has no editing controls. To keep the editor off the public web, upload only index.html and give Joash the editor file separately. In that case, import the current public file at the start of each editing session.
 
 ## Make an update
 
