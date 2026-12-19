@@ -1,0 +1,216 @@
+{
+  "name": "Joash Chu",
+  "role": "Microbiology PhD student",
+  "lab": "Turner Lab · Yale University",
+  "topic": "Host–Microbe Interactions",
+  "heading": "How hosts and\nmicrobes *shape\none another.*",
+  "intro": "I study the ecology and evolution of host–microbe interactions. At Yale, I investigate how bacterial defences shape the evolution of bacteriophages.",
+  "simple": "I study how microbes and their hosts change each other over time. At Yale, I focus on bacteria and the viruses that infect them, called phages.",
+  "description": "Joash Chu studies host–microbe interactions. Explore his current research on phages and bacteria at Yale, publications and academic background.",
+  "research": "Phage–bacteria\n*interactions.*",
+  "labText": "Turner Lab publications ↗",
+  "labURL": "https://turnerlab.yale.edu/publications",
+  "themes": [
+    {
+      "label": "Host defence",
+      "question": "What determines susceptibility to phages?",
+      "answer": "I’m interested in how the diversity of bacterial defence systems shapes susceptibility across different phages.",
+      "simpleQ": "How do bacteria fight back?",
+      "simpleA": "When a virus meets a bacterium, infection isn’t a given. Bacteria have different ways to defend themselves. Can a defence against one virus protect them from another?",
+      "term": "What’s a phage?",
+      "definition": "A bacteriophage, or phage, is a virus that infects bacteria."
+    },
+    {
+      "label": "Phage adaptation",
+      "question": "How does host defence shape phage evolution?",
+      "answer": "Changes in host defence can alter selection on phage populations. How do those changes affect the range of hosts a phage can infect?",
+      "simpleQ": "How do phages respond?",
+      "simpleA": "As bacteria change, some phages can still infect them. Others can’t. Over time, that difference can change which phages are common.",
+      "term": "What’s a host?",
+      "definition": "A host is the organism a virus relies on to reproduce. For a phage, that organism is a bacterium."
+    },
+    {
+      "label": "Evolutionary trade-offs",
+      "question": "When is resistance advantageous?",
+      "answer": "How does ecological context influence the balance between the protective benefit of resistance and its effects on competitive fitness?",
+      "simpleQ": "What does resistance cost?",
+      "simpleA": "A change that helps a bacterium survive a virus might also make it harder to compete for food. Whether that change helps overall depends on its surroundings.",
+      "term": "What’s a trade-off?",
+      "definition": "A trait can help in one situation and carry a cost in another. Both effects matter for evolution."
+    }
+  ],
+  "earlier": [
+    {
+      "title": "Microbiomes & metagenomics",
+      "summary": "My early work explored microbial communities through metagenomics. Today I bring that ecological perspective to the study of phage–host interactions.",
+      "plain": "I started by studying communities of microbes through the DNA they leave in a sample. That led me to ask how individual microbes affect one another."
+    },
+    {
+      "title": "Pathogen genomics",
+      "summary": "I contributed to studies of genomic diversity in Candida auris and the surveillance of multidrug-resistant Shigella flexneri.",
+      "plain": "I worked on studies that compared DNA from fungi and bacteria to see how closely related different samples were."
+    }
+  ],
+  "papers": [
+    {
+      "id": "abp013",
+      "title": "Novel Phage Lysin Abp013 against Acinetobacter baumannii",
+      "year": "2022",
+      "journal": "Antibiotics · 11(2): 169",
+      "authors": "Chu J et al.",
+      "credit": "First author",
+      "doi": "10.3390/antibiotics11020169",
+      "summary": "Characterization of Abp013, a phage-derived lysin investigated against Acinetobacter baumannii.",
+      "plain": "The team studied a protein from a phage to see how it acts against a bacterium called Acinetobacter baumannii.",
+      "tag": "Phage lysins",
+      "contribution": ""
+    },
+    {
+      "id": "candida-auris",
+      "title": "Detection and characterisation of a sixth Candida auris clade in Singapore: a genomic and phenotypic study",
+      "year": "2024",
+      "journal": "The Lancet Microbe · 5: 100878",
+      "authors": "Suphavilai C et al. · Including Joash Chu",
+      "credit": "Co-author",
+      "doi": "10.1016/S2666-5247(24)00101-0",
+      "summary": "Genomic and phenotypic characterization of a distinct Candida auris clade detected in Singapore.",
+      "plain": "The researchers identified a distinct branch of the family tree of the fungus Candida auris in Singapore.",
+      "tag": "Fungal genomics",
+      "contribution": ""
+    },
+    {
+      "id": "shigella",
+      "title": "Clonal serotype 1c multidrug-resistant Shigella flexneri detected in multiple institutions by sentinel-site sequencing",
+      "year": "2022",
+      "journal": "Frontiers in Medicine · 9: 964640",
+      "authors": "Ko K et al. · Including Joash Chu",
+      "credit": "Co-author",
+      "doi": "10.3389/fmed.2022.964640",
+      "summary": "Whole-genome sequencing linked resistant bacterial isolates across institutions, demonstrating a route to earlier recognition of a possible outbreak cluster.",
+      "plain": "Researchers found closely related drug-resistant bacteria in several institutions. Comparing their DNA helped flag a possible outbreak.",
+      "tag": "Genomic surveillance",
+      "contribution": ""
+    }
+  ],
+  "about": "Curious about the\n*microscopic world.*",
+  "bio": "I’m Joash Chu, a microbiology PhD student in the Turner Lab at Yale University. I study how interactions between hosts and microbes evolve, from microbial communities to individual phage–bacteria pairs.\n\nMy background in metagenomics informs how I think about bacterial defence. I’m particularly interested in how the ecology of chronic infections, including those associated with cystic fibrosis, shapes phage–bacteria interactions.",
+  "bioPlain": "I’m Joash Chu, a PhD student in the Turner Lab at Yale University. I started out studying whole communities of microbes. Today I look closely at two members of those communities, bacteria and the viruses that infect them.\n\nOne question that draws me to this work is how bacteria and viruses change over the course of a long-lasting infection, like those some people with cystic fibrosis experience.",
+  "timeline": [
+    {
+      "title": "Yale University · Turner Lab",
+      "detail": "PhD student in Microbiology · United States",
+      "jump": "#research"
+    },
+    {
+      "title": "Pathogen genomics & phage research",
+      "detail": "",
+      "jump": "#publications"
+    },
+    {
+      "title": "Microbiome research & metagenomics",
+      "detail": "Microbial community ecology",
+      "jump": ""
+    },
+    {
+      "title": "Nanyang Technological University",
+      "detail": "BSc (Hons), Biological Sciences · Singapore",
+      "jump": ""
+    }
+  ],
+  "updates": "Ideas beyond *the paper.*",
+  "show": true,
+  "posts": [
+    {
+      "url": "https://www.linkedin.com/posts/joashjkc_gyss2024-youngscientists-sustainability-activity-7151823919555952640-894b",
+      "title": "Global Young Scientists Summit 2024",
+      "body": "",
+      "date": "",
+      "native": true
+    },
+    {
+      "url": "https://www.linkedin.com/posts/joashjkc_research-science-engineering-activity-7093472676802920448--7-z",
+      "title": "National Science Scholarship (PhD) 2023",
+      "body": "",
+      "date": "",
+      "native": true
+    }
+  ],
+  "connect": "Let’s *connect.*",
+  "contact": "Get in touch about research, collaborations or a question about my work.",
+  "email": "",
+  "profile": "https://www.linkedin.com/in/joashjkc/",
+  "cv": "",
+  "faq": [
+    {
+      "question": "What is a bacteriophage?",
+      "answer": "A bacteriophage, or phage, is a virus that infects bacteria.",
+      "link": "",
+      "url": ""
+    },
+    {
+      "question": "What does Joash study?",
+      "answer": "Joash studies host–microbe interactions. His current work explores bacterial defence against phages and the costs of resistance.",
+      "link": "Explore the themes ↗",
+      "url": "#research"
+    },
+    {
+      "question": "Can I get a paper explained?",
+      "answer": "Select “Plain language” in the header to read accessible summaries.",
+      "link": "Browse publications ↗",
+      "url": "#publications"
+    },
+    {
+      "question": "Where can I learn about the lab?",
+      "answer": "",
+      "link": "Visit Turner Lab projects ↗",
+      "url": "https://turnerlab.yale.edu/projects"
+    },
+    {
+      "question": "How can I collaborate?",
+      "answer": "",
+      "link": "Contact Joash ↓",
+      "url": "#contact"
+    }
+  ],
+  "look": {
+    "light": {
+      "bg": "#faf9f3",
+      "ink": "#0d3032",
+      "green": "#006e66",
+      "soft": "#eaf2ed",
+      "muted": "#4d6261",
+      "solid": "#084f4c",
+      "links": "#006e66",
+      "phage": "#188e85",
+      "glint": "#65e5c3",
+      "paper": "#fffefa",
+      "line": "#cddbd4"
+    },
+    "dark": {
+      "bg": "#0c2125",
+      "ink": "#f3f1e6",
+      "green": "#7ae0cc",
+      "soft": "#122e32",
+      "muted": "#b7cac7",
+      "solid": "#135f58",
+      "links": "#7ae0cc",
+      "phage": "#3cbaab",
+      "glint": "#9ff7dc",
+      "paper": "#173639",
+      "line": "#325154"
+    },
+    "heading": "Georgia",
+    "body": "DM Sans",
+    "headSize": 100,
+    "bodySize": 100,
+    "first": "light"
+  },
+  "photo": {
+    "src": "",
+    "alt": "",
+    "shape": "circle",
+    "x": 50,
+    "y": 38,
+    "zoom": 100
+  }
+}

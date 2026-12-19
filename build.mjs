@@ -1,0 +1,25 @@
+import {readFileSync,writeFileSync,mkdirSync,rmSync} from 'node:fs'
+import {JSDOM} from 'jsdom'
+import {publishable} from './studio/rules.mjs'
+import {rendering} from './studio/renderer.mjs'
+const read=name=>readFileSync(name,'utf8')
+const template=read('studio/template.html')
+const data=publishable(JSON.parse(read('portfolio.json')))
+const {window}=new JSDOM(template)
+const {render}=rendering(window.document,window.document)
+const page=render(data)
+window.close()
+const part=name=>read('studio/'+name).replace(/^(?:export |import ).*$/gm,'')
+const script=['rules.mjs','renderer.mjs','editor.js','publish.js'].map(part).join('\n;\n')
+if(/<\/script/i.test(script))throw Error('Unexpected script terminator')
+const editor=read('studio/shell.html')
+ .replace('/*EXTRA*/',()=>read('studio/extra.css'))
+ .replace('BASE64_TEMPLATE',()=>Buffer.from(template).toString('base64'))
+ .replace('/*APP*/',()=>script)
+ .replace('<script id="template"',()=>'<script type="application/json" id="initial">'+JSON.stringify(data).replace(/</g,'\\u003c')+'</script>\n<script id="template"')
+writeFileSync('studio/private.html',editor)
+rmSync('dist',{recursive:true,force:true})
+mkdirSync('dist')
+writeFileSync('dist/index.html',page)
+writeFileSync('dist/release.json',JSON.stringify({commit:process.env.COMMIT_REF||'local'}))
+console.log('Portfolio built. Only index.html and release.json are public.')

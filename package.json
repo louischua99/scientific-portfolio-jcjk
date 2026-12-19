@@ -1,0 +1,9 @@
+{
+  "name":"joash-portfolio",
+  "version":"5.2.0",
+  "private":true,
+  "type":"module",
+  "scripts":{"build":"node build.mjs","test":"node --test test/*.test.mjs"},
+  "engines":{"node":">=22"},
+  "dependencies":{"jsdom":"26.1.0"}
+}
